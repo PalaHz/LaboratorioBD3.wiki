@@ -21,6 +21,10 @@ Enunciar al menos dos transacciones de consulta de datos que correspondan a repo
 
 ## Sentencias necesarias
 Para cada reporte identificado en el punto anterior escribir la sentencia SQL necesaria para obtenerlo sobre el esquema de datos relacional (BD Transaccional). 
+Las sentencias se realizaron considerando la siguiente base de datos:
+
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/DiagramaRelacionalBase.JPG?raw=true)
+
 
 ## Diseño multidimensional
 Realizar un diseño multidimensional (esquema estrella) (cubo) orientado a facilitar la obtención de esos mismos reportes.
