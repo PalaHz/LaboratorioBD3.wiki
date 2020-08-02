@@ -9,10 +9,15 @@ Tras una revisión sobre el proyecto realizado en el primer bimestre, se tomó l
 En esta ocasión se decidió realizar un sistema de gestión de base de datos sobre ordenes realizadas, con pedidos, proveedores y productos
 ### Diagrama relacional:
 
-![](https://github.com/PalaHz/LaboratorioBD3/blob/master/DiagramaRelacionalBD.jpg?raw=true)
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/DiagramaRelacionalBDsss.jpg?raw=true)
 
 ## Transacciones de consulta
 Enunciar al menos dos transacciones de consulta de datos que correspondan a reportes estadísticos (no simples listados).
+
+* Total de Ganancias generadas en ordenes por cada empleado
+* Total de Ganancias generadas en ordenes por cada categoría de productos 
+* Total de órdenes compradas por clientes de la Ciudad de Loja
+* Total de Guanacias generadas en órdenes mensualmente en el año 2020
 
 ## Sentencias necesarias
 Para cada reporte identificado en el punto anterior escribir la sentencia SQL necesaria para obtenerlo sobre el esquema de datos relacional (BD Transaccional). 
