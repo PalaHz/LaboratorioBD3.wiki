@@ -3,7 +3,14 @@
 * Bryan Pilco
 * Andrés Palacios
 * Paul Sanchez
-### Diseñar cubos OLAP para el caso de estudio desarrollado en el primer bimestre. Si por alguna razón el problema planteado no permite desarrollar los cubos, se deberá elegir otro tema que permita desarrollar los cubos de datos. Deben considerar lo siguiente: 
+### Diseñar cubos OLAP para el caso de estudio desarrollado en el primer bimestre. Si por alguna razón el problema planteado no permite desarrollar los cubos, se deberá elegir otro tema que permita desarrollar los cubos de datos. 
+
+Tras una revisión sobre el proyecto realizado en el primer bimestre, se tomó la decisión de realizar un nuevo problema para el desarrollo de cubos, ya que el primer proyecto constaba de realizar consultas únicamente simples. 
+En esta ocasión se decidió realizar un sistema de gestión de base de datos sobre ordenes realizadas, con pedidos, proveedores y productos
+### Diagrama relacional:
+
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/DiagramaRelacionalBD.jpg?raw=true)
+
 ## Transacciones de consulta
 Enunciar al menos dos transacciones de consulta de datos que correspondan a reportes estadísticos (no simples listados).
 
