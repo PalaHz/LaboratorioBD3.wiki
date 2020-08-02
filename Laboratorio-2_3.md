@@ -25,5 +25,7 @@ Para cada reporte identificado en el punto anterior escribir la sentencia SQL ne
 ## Diseño multidimensional
 Realizar un diseño multidimensional (esquema estrella) (cubo) orientado a facilitar la obtención de esos mismos reportes.
 
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/Dise%C3%B1oMultidimensional.jpg?raw=true)
+
 ## Implementación
 Cada reporte implementarlo ya sea en Tableau 
