@@ -17,7 +17,7 @@ Enunciar al menos dos transacciones de consulta de datos que correspondan a repo
 * Total de Ganancias generadas en ordenes por cada empleado
 * Total de Ganancias generadas en ordenes por cada categoría de productos 
 * Total de órdenes compradas por clientes de la Ciudad de Loja
-* Total de Guanacias generadas en órdenes mensualmente en el año 2020
+* Total de Ganancias generadas en órdenes mensualmente en el año 2020
 
 ## Sentencias necesarias
 Para cada reporte identificado en el punto anterior escribir la sentencia SQL necesaria para obtenerlo sobre el esquema de datos relacional (BD Transaccional). 
@@ -28,4 +28,19 @@ Realizar un diseño multidimensional (esquema estrella) (cubo) orientado a facil
 ![](https://github.com/PalaHz/LaboratorioBD3/blob/master/Dise%C3%B1oMultidimensional.jpg?raw=true)
 
 ## Implementación
-Cada reporte implementarlo ya sea en Tableau 
+En este caso se utilizó el PowerBI, conectado a la tabla desnormalizada con los datos para la implementación:
+### Ganancias generadas en ordenes por cada empleado
+
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/PrimeraConsulta.JPG?raw=true)
+
+### Ganancias generadas en ordenes por cada categoría de productos 
+
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/Consulta2.JPG?raw=true)
+
+### Órdenes compradas por clientes de la Ciudad de Loja
+
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/Consulta3.JPG?raw=true)
+
+### Ganancias generadas en órdenes mensualmente en el año 2020
+
+![](https://github.com/PalaHz/LaboratorioBD3/blob/master/Consulta4.JPG?raw=true)
