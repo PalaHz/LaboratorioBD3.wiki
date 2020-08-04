@@ -25,6 +25,39 @@ Las sentencias se realizaron considerando la siguiente base de datos:
 
 ![](https://github.com/PalaHz/LaboratorioBD3/blob/master/DiagramaRelacionalBase.JPG?raw=true)
 
+* Total de Ganancias generadas en ordenes por cada empleado
+
+`SELECT e.nombreEmpleado as 'Empleado', sum(o.totalOrden) as total_Ganacias `
+
+`FROM Orden o, Empleado e `
+
+`where o.Empleado_idEmpleado=e.idEmpleado `
+
+`group by e.nombreEmpleado;`
+
+* Total de Ganancias generadas en ordenes por cada categoría de productos 
+
+
+
+* Total de órdenes compradas por clientes de la Ciudad de Loja
+
+`SELECT c.nombreEmpresa as 'Cliente', count(o.idOrden) as total_Ordenes `
+
+`FROM Orden o, Cliente c `
+
+`where c.idCliente=o.Cliente_idClienteid and c.ciudad='Loja' `
+
+`group by c.nombreEmpresa;`
+
+* Total de Ganancias generadas en órdenes mensualmente en el año 2020
+
+`SELECT month(o.fechaOrden) as 'Mes', sum(o.total_Ordenes) as total_Ordenes `
+
+`FROM Orden o `
+
+`where year(o.fechaOrden)=2010 `
+
+`group by month(o.fechaOrden);`
 
 ## Diseño multidimensional
 Realizar un diseño multidimensional (esquema estrella) (cubo) orientado a facilitar la obtención de esos mismos reportes.
